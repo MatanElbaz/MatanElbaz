@@ -22,12 +22,6 @@ Most of my production experience is financial infrastructure: payments, SWIFT, a
 
 Day to day that's Java and Spring Boot on AWS, with Kafka, RabbitMQ, Redis and PostgreSQL.
 
-## AI code review
-
-I led the development of an AI-powered code review system used across hundreds of developers, reviewing 10,000+ pull requests a month. It's internal to my employer, so the code isn't public.
-
-I also use AI coding tools heavily in my own work, and I'm most interested in the practical side of them: making them reliable and useful to the engineers who have to review their output.
-
 ## Snapick
 
 [Snapick](https://snapick-ai.com/) is an event-photo platform: it uses face recognition to give each guest a personal gallery of the photos they appear in. I co-founded it, build it hands-on across backend, infrastructure and product, and operate it in production.
