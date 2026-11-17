@@ -32,4 +32,5 @@ Most of my work is in private repositories. What is public:
 
 - [**spring-failure-lab**](https://github.com/MatanElbaz/spring-failure-lab): reproduce backend failures on Spring Boot and Kafka with one command. Each scenario has a test that shows the failure and a test that shows the fix. Early: one scenario so far.
 - [**backend-skills**](https://github.com/MatanElbaz/backend-skills): five Claude Code skills that check backend code against common production failure modes: idempotency, transaction boundaries, timeouts and retries, safe migrations, money handling.
+- [**the-layer-underneath**](https://github.com/MatanElbaz/the-layer-underneath): companion demo for a talk on local models and agent memory. A small Python agent harness that runs `gpt-oss:20b` on your own machine with Ollama and keeps what it learns as a markdown wiki you can open in Obsidian. One scripted scenario, tested on one machine.
 - [**1Z0-808**](https://github.com/MatanElbaz/1Z0-808): an older project, a free Q&A guide for the Oracle Java SE 8 Programmer I exam.
