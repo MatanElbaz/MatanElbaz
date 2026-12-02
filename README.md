@@ -8,13 +8,6 @@ I build systems that move money, and products that move people.
 
 Senior backend engineer and tech lead in Tel Aviv. I've spent 5+ years building and operating distributed systems in production, I build developer tooling around AI, and I co-founded and build [Snapick](https://snapick-ai.com/).
 
-```java
-public class Matan implements BackendEngineer, Founder {
-    Focus focus = Focus.of(
-        DISTRIBUTED_SYSTEMS, INFRASTRUCTURE, AI_DEV_TOOLING);
-    boolean usesAiToCode() { return true; } // and I read it
-}
-```
 
 ## Production systems
 
